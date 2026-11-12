@@ -77,7 +77,7 @@ CREATE TABLE hizmetler(
 
 CREATE TABLE odemeler(
     Odemeid INT IDENTITY(1,1) PRIMARY KEY,
-    Rezervasyonid INT FOREIGN KEY REFERENCES rezervasyonlar(Rezervasyonid), -- Buradaki yazım hatası düzeltildi
+    Rezervasyonid INT FOREIGN KEY REFERENCES rezervasyonlar(Rezervasyonid),
     Tutar DECIMAL(18,2) NOT NULL,
     Odemetarihi DATETIME DEFAULT GETDATE(),
     Odemeyontemi NVARCHAR(50),
